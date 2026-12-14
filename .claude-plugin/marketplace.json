@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "jatinsangwan",
+  "owner": { "name": "Jatin Sangwan", "url": "https://github.com/jatinsangwan96" },
+  "metadata": { "description": "Jatin Sangwan's personal Claude Code plugins. Catalog only: each plugin lives in its own repo." },
+  "plugins": [
+    {
+      "name": "foundry",
+      "description": "A generic software factory: turns a request into a reviewed pull request, merges and deploys only on your yes, and learns from every time you step in.",
+      "source": { "source": "github", "repo": "jatinsangwan96/software-foundry" },
+      "category": "development",
+      "tags": ["workflow", "agents", "review", "release"]
+    }
+  ]
+}
